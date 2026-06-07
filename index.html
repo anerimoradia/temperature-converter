@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="converter-container">
+        <h1>Temperature Converter</h1>
+        <p> Enter the temperature, select units and submit</p>
+
+        <form id="converter-form">
+            <label for="temperature">Temperature:</label>
+            <input
+                type="number"
+                id="temperature"
+                name="temperature"
+                placeholder="0.00"
+                step="any"
+            >
+
+            <label for="from-unit">From Unit</label>
+            <select id="from-unit" name="from-unit">
+                <option value="">From Unit</option>
+                <option value="fahrenheit">Fahrenheit</option>
+                <option value="celsius">Celsius</option>
+                <option value="kelvin">Kelvin</option>
+            </select>
+
+            <label for="to-unit">To Unit</label>
+            <select id="to-unit" name="to-unit">
+                <option value="">To Unit</option>
+                <option value="fahrenheit">Fahrenheit</option>
+                <option value="celsius">Celsius</option>
+                <option value="kelvin">Kelvin</option>
+            </select>
+
+            <button type="submit" id="convert-btn" disabled>Convert</button>
+        </form>
+
+        <p id="result"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
